@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RUNG RUCKUS.vcxproj" />
+  <Project Path="RUNG RUCKUS.vcxproj" Id="021af16c-d4ef-49b2-9bb7-0388da39067b" />
 </Solution>
